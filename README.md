@@ -1,11 +1,7 @@
 <h1 align="center">
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="Waving hand">
 Hey, I'm Anjas Vaidya!
-</h1>
-
-## Personal Website
-
-[Portfolio & Technical Blog](https://anjas2005.github.io/)
+</h1> [Portfolio & Technical Blog](https://anjas2005.github.io/)
 
 <p align="center">
 <a href="https://git.io/typing-svg">
