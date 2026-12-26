@@ -3,6 +3,10 @@
 Hey, I'm Anjas Vaidya!
 </h1>
 
+## Personal Website
+
+[Portfolio & Technical Blog](https://anjas2005.github.io/)
+
 <p align="center">
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3398DB&center=true&vCenter=true&width=900&lines=ML+and+Backend+Enthusiast;Turning+caffeine+into+code+%E2%98%95;Diving+deep+into+the+core+of+tech" alt="Typing SVG" />
